@@ -1,18 +1,49 @@
-# 💫 About Me:
-Passionate Machine Learning and Quantitative ML enthusiast with hands-on experience in deep learning, quantitative research, and full-stack development. I enjoy building AI systems from scratch, solving challenging problems, and applying data-driven approaches to real-world applications. Currently exploring LLMs, algorithmic trading, and scalable ML systems.
+# Mahendra Meena
 
+I build ML systems end to end: the data, the model, the API, and the page someone actually uses. B.Tech EEE at IIIT Gwalior, graduating 2027.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mahendra-meena-72047b201/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BcSRumFV%2BR2arK2fGi8v0Tg%3D%3D) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mani06.damor@gmail.com) 
+Lately that has meant a satellite and AIS fusion platform for the Gulf of Mannar, an exchange matching engine in Python, a review detector that runs inside a Chrome tab, and a product search model that fits in a browser.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Mahendr99ar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Mahendr99ar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mahendr99ar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahendra-meena-72047b201/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mani06.damor@gmail.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Mahendra99ar-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/Mahendra99ar)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Mahendr99ar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Projects
+
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **[GhostWake](https://github.com/Mahendr99ar/ghostwake)** | Matches radar ship detections against AIS to find vessels that went dark, and warns Indian fishing boats before they cross the IMBL. Every alert explains its score and waits for a human. | FastAPI, SciPy, Postgres, React, MapLibre, deck.gl | [Live](https://ghostwake.vercel.app) · [API](https://ghostwake-api.onrender.com/docs) |
+| **[NEXUS-TRADE](https://github.com/Mahendr99ar/NEXUS-TRADE-Network-Exchange-Unified-System)** | Price-time priority matching engine with O(1) cancels, a broker risk layer and a paper-trading terminal. About 70,000 orders/s, P50 under 10 µs, 60 tests. | Python, sortedcontainers, FastAPI | [Live](https://nexus-trade-network-exchange-unified.onrender.com) |
+| **[TrustLens](https://github.com/Mahendr99ar/Trustlens)** | Chrome extension that flags AI-written Amazon reviews and recomputes the rating without them. Two 33 MB models run in the browser; review text never leaves it. 0.988 ROC-AUC on unseen products. | MiniLM, ONNX, Transformers.js, Cloudflare Workers | [Models](https://huggingface.co/Mahendra99ar/trustlens-detector) |
+| **[Multimodal Product Search](https://github.com/Mahendr99ar/multimodal-product-search)** | Fine-tuned CLIP that searches 121,549 products by text or photo. Text to image Recall@1 went from 41.6% to 82.4%. Runs on EC2 or entirely in the browser. | OpenCLIP, FAISS IVF-PQ, ONNX Runtime Web, AWS | [Live](https://huggingface.co/spaces/Mahendra99ar/multimodal-product-search) |
+
+---
+
+## What I work with
+
+**Languages:** Python, C++, C, TypeScript, SQL
+
+**ML:** PyTorch, scikit-learn, Hugging Face Transformers, OpenCLIP, ONNX, FAISS, pandas, NumPy
+
+**Backend and data:** FastAPI, Flask, PostgreSQL, MySQL, SQLAlchemy, Docker
+
+**Frontend:** React, Vite, MapLibre GL, deck.gl
+
+**Cloud:** AWS (EC2, S3), Cloudflare Workers, Render, Vercel, Hugging Face Spaces, GitHub Actions
+
+---
+
+## Right now
+
+- Learning how real-time systems hold up under load, and where Python stops being fast enough
+- Reading about LLM agents that work on operational data without being allowed to act on it
+- Open to internships in ML engineering, data engineering and forward-deployed roles
+
+---
+
+<p>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Mahendr99ar&theme=transparent&hide_border=true&show_icons=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mahendr99ar&theme=transparent&hide_border=true&layout=compact" alt="Top languages" />
+</p>
